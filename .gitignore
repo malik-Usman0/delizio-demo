@@ -1,0 +1,11 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+supabase/.temp/
+*.log
+/AGENTS.md
+/planning/
+/WhatsApp Image*.jpeg
+/logo.jpeg
